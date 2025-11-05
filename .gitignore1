@@ -1,0 +1,22 @@
+# Ignore environment and sensitive files
+*.env
+key.env
+
+# Ignore Python virtual environment folders
+venv/
+env/
+
+# Ignore OS and editor files
+_pycache_/
+.DS_Store
+*.log
+
+# Ignore VS Code settings
+.vscode/
+
+# Node modules (if any frontend part)
+node_modules/
+
+# Build or temp files
+dist/
+build/
