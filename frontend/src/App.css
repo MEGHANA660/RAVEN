@@ -1,0 +1,165 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.3s;
+}
+.app-container.light {
+  background:blue;
+  color: #111827;
+}
+.app-container.dark {
+  background: #1e293b;
+  color: #f9fafb;
+}
+
+/* Left Pane */
+.left-pane {
+  width: 220px;
+  background: linear-gradient(135deg, #1e293b, #334155);
+  color: white;
+  transition: width 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+.left-pane.collapsed {
+  width: 60px;
+}
+.pane-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #0f172a;
+}
+.pane-content {
+  padding: 12px;
+}
+.menu {
+  list-style: none;
+  padding: 0;
+}
+.menu li {
+  padding: 10px;
+  margin: 6px 0;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.menu li:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Center Notes */
+.center-pane {
+  flex: 1;
+  padding: 20px;
+  position: relative;
+}
+.icons-top {
+  position: absolute;
+  top: 15px;
+  right: 320px;
+  display: flex;
+  gap: 12px;
+}
+.icon {
+  background: white;
+  padding: 6px 8px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 60px;
+}
+.note {
+  background: violet;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  height: 200px;
+  display: flex;
+}
+.note textarea {
+  flex: 1;
+  border: none;
+  background: transparent;
+  resize: none;
+  outline: none;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Right Chatbox */
+.right-pane {
+  width: 300px;
+  background:black;
+  border-left: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+}
+.app-container.dark .right-pane {
+  background: #334155;
+  border-left: 1px solid #475569;
+}
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #e2e8f0;
+  font-weight: bold;
+}
+.app-container.dark .chat-header {
+  background: #475569;
+}
+.robo {
+  font-size: 20px;
+}
+.chat-box {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+}
+.chat-msg {
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  max-width: 80%;
+}
+.chat-msg.bot {
+  background: #e5e7eb;
+  align-self: flex-start;
+}
+.chat-msg.user {
+  background: #3b82f6;
+  color: white;
+  align-self: flex-end;
+}
+.chat-input {
+  display: flex;
+  border-top: 1px solid #e5e7eb;
+}
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+.chat-input button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+}
+.chat-input button:hover {
+  background: #1d4ed8;
+}
